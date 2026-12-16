@@ -8,20 +8,19 @@ numeric send gate. Deterministic, no network, no subprocess.
 
 import os
 
-ENTRY = """COLD EMAIL FORMULA - fill 6 slots, send in 2 min
-SLOTS: [Name] [Company] [Trigger] [Pain] [Peer+Result] [Tool]
-SUBJECT (pick 1, max 41 chars):
+ENTRY = """COLD EMAIL FORMULA
+SUBJECTS (pick 1):
 1. [Name], quick idea for [Company]
-2. [Trigger] at [Company] - one idea
+2. [Trigger] at [Company]?
 3. How [Peer] cut [Pain] [X]%?
 4. 15 min on [Pain]?
-OPENER: Saw [Trigger] at [Company] - congrats. Most [Role]s say [Pain] eats [X] hrs/week; true for your team?
-BODY: We help [Segment] get [Outcome] without [Old way]. [Peer] went [Before] to [After] in [Time]. Plugs into [Tool]; live in [Setup].
-CTA: Open to 15 min Thu 10:00 or Fri 14:00 [TZ]? Reply YES for invite + 1-page teardown. Reply NO and I close the loop.
-FOLLOW-UP +3d: [Name], floating this up: [Peer] saved [X] hrs/week on [Pain]. Want the 2-min teardown for [Company]?
-+7d breakup: Should I close your file, [Name]? If [Pain] is handled I stop here; if not, reply SEND.
-FILLED: "Maya, quick idea for Northwind" / Saw Northwind opened its Austin hub Mar 3 - congrats. Most ops leads say late deliveries eat 6 hrs/week; true for your team? FleetCo cut late deliveries 18% to 7% in 6 weeks.
-SEND GATE - all must pass or do not send: subject 41 chars max; body 90 words max; 0 links in email 1; exactly 1 CTA; reading grade 6 or below; no FREE, guarantee, act now or !!!; every [slot] replaced; name and company spelled right; send Tue-Thu 8-10am prospect time. Self-test: read aloud - if you would delete it, rewrite line 1.
+OPENER: Saw [Company]'s [Trigger]. [Role]s say [Pain] eats [X] hrs/wk - true for you?
+BODY: [Product]: [Outcome] for [Segment], no [Old way]. [Peer]: [Before]->[After] in [Time]; [Tool]-ready in [Setup].
+CTA: 15 min Thu 10:00 or Fri 14:00 [TZ]? YES: invite + teardown. NO: I close the loop.
++3d: [Name], bumping this: [Peer] saved [X] hrs/wk on [Pain]. Want [Company]'s 2-min teardown?
++7d: Close your file, [Name]? [Pain] handled? I stop. If not, reply SEND.
+FILLED: "Maya, quick idea for Northwind" - Saw Northwind opened Austin hub Mar 3; ops leads: late deliveries eat 6 hrs/wk. True for you? FleetCo: 18%->7% late in 6 wks.
+GATE (all pass or no send): subject 41 max; body 90 words; 0 links #1; 1 CTA; grade 6 max; no FREE/guarantee/act now/!!!; slots filled; names right; Tue-Thu 8-10am local. Would you delete it? Rewrite line 1.
 """
 
 
